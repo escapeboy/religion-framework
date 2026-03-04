@@ -1,0 +1,16 @@
+# OS
+.DS_Store
+Thumbs.db
+*~
+
+# IDEs
+.idea/
+.vscode/
+.fleet/
+.nova/
+.zed/
+
+# Tools
+.claude/
+.serena/
+.playwright-mcp/
